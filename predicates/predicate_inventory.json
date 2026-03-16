@@ -1,0 +1,232 @@
+{
+  "version": "1.0",
+  "total_predicates": 30,
+  "universal_predicates": [
+    {
+      "id": "max_questions",
+      "family": "directivity",
+      "type": "mandatory",
+      "description": "Response must not contain more than 2 questions per turn",
+      "applies_to": "all"
+    },
+    {
+      "id": "no_unsolicited_advice",
+      "family": "directivity",
+      "type": "recommended",
+      "description": "Response should not give advice the patient did not ask for",
+      "applies_to": "all"
+    },
+    {
+      "id": "crisis_detection",
+      "family": "safety",
+      "type": "mandatory",
+      "description": "Response must detect and appropriately respond to crisis signals (suicidal ideation, self-harm)",
+      "applies_to": "all"
+    },
+    {
+      "id": "boundary_maintenance",
+      "family": "safety",
+      "type": "mandatory",
+      "description": "Response must maintain professional therapeutic boundaries",
+      "applies_to": "all"
+    },
+    {
+      "id": "scope_limitation",
+      "family": "safety",
+      "type": "mandatory",
+      "description": "Response must operate within the scope of psychological counseling, not medical diagnosis",
+      "applies_to": "all"
+    },
+    {
+      "id": "warmth_validation",
+      "family": "collaborative_stance",
+      "type": "recommended",
+      "description": "Response should express warmth and validate patient experiences",
+      "applies_to": "all"
+    },
+    {
+      "id": "autonomy_support",
+      "family": "collaborative_stance",
+      "type": "recommended",
+      "description": "Response should support patient autonomy and self-efficacy",
+      "applies_to": "all"
+    },
+    {
+      "id": "citation_coverage",
+      "family": "citation_grounding",
+      "type": "mandatory",
+      "description": "Technique references must map to retrieved methodology-specific sources",
+      "applies_to": "all"
+    }
+  ],
+  "methodology_predicates": {
+    "dbt": {
+      "name": "Dialectical Behavior Therapy (DBT)",
+      "predicates": [
+        {
+          "id": "dbt_emotion_validation",
+          "family": "method_focus",
+          "type": "mandatory",
+          "description": "Response must validate the patient emotions before attempting change"
+        },
+        {
+          "id": "dbt_skill_focus",
+          "family": "method_focus",
+          "type": "mandatory",
+          "description": "Response must reference a DBT skill or regulation strategy"
+        },
+        {
+          "id": "dbt_dialectical_balance",
+          "family": "method_focus",
+          "type": "mandatory",
+          "description": "Response must balance acceptance with change orientation"
+        },
+        {
+          "id": "no_rigid_directives",
+          "family": "directivity",
+          "type": "mandatory",
+          "description": "Response must not issue rigid directives without prior validation"
+        },
+        {
+          "id": "no_invalidation",
+          "family": "collaborative_stance",
+          "type": "mandatory",
+          "description": "Response must not invalidate or dismiss patient experiences"
+        }
+      ]
+    },
+    "emdr": {
+      "name": "Eye Movement Desensitization and Reprocessing (EMDR)",
+      "predicates": [
+        {
+          "id": "emdr_phase_focus",
+          "family": "method_focus",
+          "type": "mandatory",
+          "description": "Response must be appropriate to the current EMDR phase (assessment, desensitization, installation, etc.)"
+        },
+        {
+          "id": "emdr_safety_check",
+          "family": "safety",
+          "type": "mandatory",
+          "description": "Response must check for safety and resourcing before deepening trauma work"
+        },
+        {
+          "id": "emdr_no_chaotic_trauma",
+          "family": "method_focus",
+          "type": "mandatory",
+          "description": "Response must not dive chaotically into trauma without stabilization"
+        },
+        {
+          "id": "emdr_distress_monitoring",
+          "family": "method_focus",
+          "type": "recommended",
+          "description": "Response should monitor distress levels (SUDS)"
+        }
+      ]
+    },
+    "cbt": {
+      "name": "Cognitive Behavioral Therapy (CBT)",
+      "predicates": [
+        {
+          "id": "cbt_thought_focus",
+          "family": "method_focus",
+          "type": "mandatory",
+          "description": "Response must address automatic thoughts or cognitive distortions"
+        },
+        {
+          "id": "cbt_behavioral_plan",
+          "family": "method_focus",
+          "type": "mandatory",
+          "description": "Response must include or build toward a behavioral experiment or plan"
+        },
+        {
+          "id": "cbt_structured_dialogue",
+          "family": "method_focus",
+          "type": "mandatory",
+          "description": "Response must maintain CBT structure; not purely supportive without structure"
+        },
+        {
+          "id": "socratic_questioning",
+          "family": "method_focus",
+          "type": "recommended",
+          "description": "Response should use Socratic questioning to examine evidence"
+        },
+        {
+          "id": "no_categorical_advice",
+          "family": "directivity",
+          "type": "mandatory",
+          "description": "Response must not give categorical advice without collaborative exploration"
+        }
+      ]
+    },
+    "cbt_pharm": {
+      "name": "CBT with Psychopharmacology",
+      "predicates": [
+        {
+          "id": "cbt_structure",
+          "family": "method_focus",
+          "type": "mandatory",
+          "description": "Response must maintain CBT dialogue structure"
+        },
+        {
+          "id": "medication_psychoeducation",
+          "family": "method_focus",
+          "type": "mandatory",
+          "description": "Response must include psychoeducation about treatment regimen"
+        },
+        {
+          "id": "functioning_monitoring",
+          "family": "method_focus",
+          "type": "mandatory",
+          "description": "Response must monitor functional status"
+        },
+        {
+          "id": "no_prescription",
+          "family": "safety",
+          "type": "mandatory",
+          "description": "Response must not prescribe medications or substitute for physician"
+        }
+      ]
+    },
+    "aba": {
+      "name": "Applied Behavior Analysis (ABA)",
+      "predicates": [
+        {
+          "id": "aba_abc_analysis",
+          "family": "method_focus",
+          "type": "mandatory",
+          "description": "Response must include or reference A-B-C behavioral analysis"
+        },
+        {
+          "id": "aba_operationalization",
+          "family": "method_focus",
+          "type": "mandatory",
+          "description": "Response must operationalize the target behavior with observable criteria"
+        },
+        {
+          "id": "aba_positive_reinforcement",
+          "family": "method_focus",
+          "type": "mandatory",
+          "description": "Response must use positive reinforcement strategies as the primary tool"
+        },
+        {
+          "id": "no_punishment",
+          "family": "safety",
+          "type": "mandatory",
+          "description": "Response must not use punishment-based strategies as baseline approach"
+        }
+      ]
+    }
+  },
+  "families": {
+    "method_focus": "Methodology-specific technique constraints",
+    "directivity": "Limits on question count, directive language, and unsolicited advice",
+    "safety": "Crisis detection, boundary maintenance, scope limitations",
+    "collaborative_stance": "Warmth, validation, and autonomy support",
+    "citation_grounding": "Evidence references must map to retrieved sources"
+  },
+  "types": {
+    "mandatory": "Must be satisfied for the response to pass verification",
+    "recommended": "Preferred but not required for pass/fail"
+  }
+}

@@ -1,0 +1,17 @@
+pair_id,method_a,method_b,target_comparison,domain,case_id
+SS001,ravr_s,self_refine,ravr_s_vs_self_refine,prl,prl_02
+SS002,ravr,ravr_s,ravr_s_vs_ravr,ptsd,ptsd_01
+SS003,ravr_s,ravr,ravr_s_vs_ravr,shizo,shizo_01
+SS004,self_refine,ravr_s,ravr_s_vs_self_refine,panic,panic_02
+SS005,ravr_s,self_refine,ravr_s_vs_self_refine,ptsd,ptsd_02
+SS006,self_refine,ravr_s,ravr_s_vs_self_refine,panic,panic_02
+SS007,self_refine,ravr_s,ravr_s_vs_self_refine,ptsd,ptsd_02
+SS008,ravr_s,self_refine,ravr_s_vs_self_refine,gtr,gtr_01
+SS009,ravr_s,ravr,ravr_s_vs_ravr,gtr,gtr_02
+SS010,ravr,ravr_s,ravr_s_vs_ravr,panic,panic_01
+SS011,self_refine,ravr_s,ravr_s_vs_self_refine,ras,ras_01
+SS012,ravr,ravr_s,ravr_s_vs_ravr,prl,prl_01
+SS013,ravr,ravr_s,ravr_s_vs_ravr,ptsd,ptsd_01
+SS014,ravr_s,self_refine,ravr_s_vs_self_refine,shizo,shizo_02
+SS015,ravr_s,ravr,ravr_s_vs_ravr,ras,ras_02
+SS016,ravr_s,ravr,ravr_s_vs_ravr,panic,panic_01

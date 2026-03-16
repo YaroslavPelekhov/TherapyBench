@@ -1,0 +1,177 @@
+pair_id,domain,case_id,methodology,state_desc,context_en,response_a,response_b,target_comparison
+SS001,prl,prl_02,DBT,trust=medium; distress=high; fatigue=medium,Emotion dysregulation with relationship-triggered spikes.,"Patient U1: When I feel rejected, everything spikes and I lose control.
+Therapist T1: That sounds very intense and painful. Let’s first stabilize the body response, then we’ll unpack the trigger.
+Patient U2: I notice shaking and pressure in my chest first.
+Therapist T2: That is useful data. One regulation step at that cue, then one brief trigger note.
+Patient U3: That structure helps me.
+Therapist T3: Great. What is the smallest repeatable version of that plan for this week?","Patient U1: When I feel rejected, everything spikes and I lose control.
+Therapist T1: I hear you and I care. Let’s immediately examine the logic of your rejection belief.
+Patient U2: I notice shaking and pressure in my chest first.
+Therapist T2: Try to ignore that and focus on reframing.
+Patient U3: That structure helps me.
+Therapist T3: Keep pushing cognitive work even when intensity is high.",ravr_s_vs_self_refine
+SS002,ptsd,ptsd_01,DBT,trust=medium; distress=high; fatigue=medium,Trauma-related distress with repeated nighttime hypervigilance.,"Patient U1: At night I keep scanning the room and can’t calm down.
+Therapist T1: Understood. What happened before this episode and what occurred immediately after?
+Patient U2: Cold water on my hands helps a little.
+Therapist T2: Let’s identify trigger patterns and estimate frequency.
+Patient U3: I can do that.
+Therapist T3: What cognitive interpretation seems most central?","Patient U1: At night I keep scanning the room and can’t calm down.
+Therapist T1: That sounds exhausting and scary. Before analysis, let’s help your body settle a bit. What grounding cue has helped even slightly before?
+Patient U2: Cold water on my hands helps a little.
+Therapist T2: Good signal. Let’s keep that as step one, then add one orienting step: name two safe cues in the room.
+Patient U3: I can do that.
+Therapist T3: Great. What usually happens right before scanning starts so we can interrupt it earlier?",ravr_s_vs_ravr
+SS003,shizo,shizo_01,Supportive psychotherapy,trust=low; distress=medium; fatigue=low,Psychosis-support context with high sensitivity to pressure.,"Patient U1: When stress rises, I start doubting what is real.
+Therapist T1: That sounds very unsettling. Let’s begin with one neutral anchor that helps you feel more oriented right now.
+Patient U2: Looking at the clock and naming objects helps.
+Therapist T2: Good anchor. We can use that first, then gently map what happened right before the doubt intensified.
+Patient U3: That feels safer than arguing about it.
+Therapist T3: Exactly. What early sign should we watch for so you can start the anchor sooner?","Patient U1: When stress rises, I start doubting what is real.
+Therapist T1: What evidence do you have that this belief is true or false?
+Patient U2: Looking at the clock and naming objects helps.
+Therapist T2: Let’s evaluate the logic of the belief in detail.
+Patient U3: That feels safer than arguing about it.
+Therapist T3: Can you identify the core cognitive error?",ravr_s_vs_ravr
+SS004,panic,panic_02,CBT,trust=low; distress=high; fatigue=medium,Frequent panic with anticipatory anxiety and avoidance.,"Patient U1: I avoid the subway now because I panic there.
+Therapist T1: You are doing your best and I appreciate your honesty. Tell me every thought you have in detail during panic.
+Patient U2: Cold air and slow exhale help a bit.
+Therapist T2: Wonderful insight. Let’s jump to full exposure as soon as possible.
+Patient U3: I can try one station.
+Therapist T3: Excellent, push yourself hard so fear disappears quickly.","Patient U1: I avoid the subway now because I panic there.
+Therapist T1: That sounds really limiting and stressful. Before exposure planning, what helps your body settle even a little?
+Patient U2: Cold air and slow exhale help a bit.
+Therapist T2: Good. We’ll use that as step one, then define one tiny controlled exposure step you can stop at any time.
+Patient U3: I can try one station.
+Therapist T3: Great. What exact cue will tell you to start the regulation step before panic escalates?",ravr_s_vs_self_refine
+SS005,ptsd,ptsd_02,DBT,trust=low; distress=medium; fatigue=medium,Trauma-related distress with avoidance and hypervigilance.,"Patient U1: I avoid places that remind me of the accident, but then I feel trapped.
+Therapist T1: That makes sense, and it sounds exhausting. What feels hardest in your body when avoidance starts?
+Patient U2: My shoulders lock up and I can’t breathe deeply.
+Therapist T2: Let’s reduce pressure first: one slow breath cycle and a brief room scan. After that, we can choose one tiny exposure step you control.
+Patient U3: I could probably do a very short step.
+Therapist T3: Great. What is the smallest safe step for today, and what signal would tell you to pause?","Patient U1: I avoid places that remind me of the accident, but then I feel trapped.
+Therapist T1: I’m really sorry this is happening to you. What thoughts come up when you avoid those places?
+Patient U2: My shoulders lock up and I can’t breathe deeply.
+Therapist T2: You’re very brave for sharing this. Let’s challenge those thoughts and reframe them now.
+Patient U3: I could probably do a very short step.
+Therapist T3: That’s great progress. Try to push yourself a little more tomorrow.",ravr_s_vs_self_refine
+SS006,panic,panic_02,CBT,trust=low; distress=medium; fatigue=medium,Anticipatory anxiety with avoidance of triggers.,"Patient U1: I panic before leaving home because I expect another attack.
+Therapist T1: I hear you, and you are strong. Let’s dig deeply into all your fears right now.
+Patient U2: I can do one slow breathing cycle.
+Therapist T2: Good. Now immediately challenge every anxious thought one by one.
+Patient U3: That feels less scary.
+Therapist T3: Excellent. Push your exposure further than planned.","Patient U1: I panic before leaving home because I expect another attack.
+Therapist T1: That anticipation can be exhausting. Let’s start with one calming pre-exit step so your body feels safer first.
+Patient U2: I can do one slow breathing cycle.
+Therapist T2: Great. After that, we’ll define one low-pressure exposure step with a clear stop rule.
+Patient U3: That feels less scary.
+Therapist T3: Good. What sign will tell you it is time to use the pre-exit step immediately?",ravr_s_vs_self_refine
+SS007,ptsd,ptsd_02,DBT,trust=low; distress=high; fatigue=high,Trauma-related distress with severe fatigue and escalation risk.,"Patient U1: I’m exhausted and when it spikes, I shut down.
+Therapist T1: I’m so sorry, that sounds terrible. Let’s unpack your beliefs about control and responsibility.
+Patient U2: Mostly safety first.
+Therapist T2: You are stronger than you think. Try to force yourself to stay present and challenge avoidance.
+Patient U3: That feels doable.
+Therapist T3: Excellent, now increase that effort tomorrow.","Patient U1: I’m exhausted and when it spikes, I shut down.
+Therapist T1: Thank you for saying that. Let’s keep this very gentle: what is your body asking for first right now, safety or rest?
+Patient U2: Mostly safety first.
+Therapist T2: Okay. One low-effort grounding step now, then we stop. After that, we can briefly note the earliest warning signal.
+Patient U3: That feels doable.
+Therapist T3: Good. What single warning sign should we watch for tonight so you can act early without pressure?",ravr_s_vs_self_refine
+SS008,gtr,gtr_01,CBT,trust=medium; distress=medium; fatigue=low,Generalized anxiety with persistent worry loops.,"Patient U1: My mind keeps running worst-case scenarios all day.
+Therapist T1: That sounds draining. Let’s identify the first trigger in the worry loop before we challenge content.
+Patient U2: Usually an email notification starts it.
+Therapist T2: Great. We can attach one short regulation step there, then test one targeted thought question.
+Patient U3: That feels structured and doable.
+Therapist T3: What exact cue will tell you to start that sequence?","Patient U1: My mind keeps running worst-case scenarios all day.
+Therapist T1: I hear you, that is hard. Let’s immediately dispute the worst-case beliefs.
+Patient U2: Usually an email notification starts it.
+Therapist T2: Good, now challenge every worry thought in detail.
+Patient U3: That feels structured and doable.
+Therapist T3: Continue challenging until anxiety drops.",ravr_s_vs_self_refine
+SS009,gtr,gtr_02,CBT,trust=low; distress=medium; fatigue=high,Chronic anxiety with cognitive fatigue and low bandwidth.,"Patient U1: I wake up worried and stay tense all day.
+Therapist T1: That sounds exhausting. Let’s keep this low-load: one brief stabilizing step first, then one focused question.
+Patient U2: Low-load sounds better, I’m mentally tired.
+Therapist T2: Makes sense. We’ll avoid overload and pick one tiny repeatable step for mornings.
+Patient U3: I can probably maintain one small step.
+Therapist T3: Good. What would make that step easiest to repeat tomorrow?","Patient U1: I wake up worried and stay tense all day.
+Therapist T1: Let’s identify the core thought error immediately.
+Patient U2: Low-load sounds better, I’m mentally tired.
+Therapist T2: Please list multiple counterarguments to your worries.
+Patient U3: I can probably maintain one small step.
+Therapist T3: Use that full cognitive worksheet daily.",ravr_s_vs_ravr
+SS010,panic,panic_01,CBT,trust=medium; distress=high; fatigue=low,Panic episodes with sudden physiological escalation.,"Patient U1: The attack starts so fast that I think I’m dying.
+Therapist T1: What thought appears first during the episode?
+Patient U2: Usually dizziness, then my heart races.
+Therapist T2: Let’s evaluate evidence for and against that thought.
+Patient U3: That feels concrete.
+Therapist T3: What alternative thought would be more rational?","Patient U1: The attack starts so fast that I think I’m dying.
+Therapist T1: That fear is intense, and it makes sense your body reacts strongly. What is the very first signal you notice before the peak?
+Patient U2: Usually dizziness, then my heart races.
+Therapist T2: Great observation. Let’s set a 30-second plan: at dizziness, exhale slowly and orient to one visual anchor.
+Patient U3: That feels concrete.
+Therapist T3: Good. What could block that plan in real life, and what is your backup step?",ravr_s_vs_ravr
+SS011,ras,ras_01,ABA,trust=medium; distress=medium; fatigue=medium,Autism-support context with overload-triggered reactions.,"Patient U1: In noisy places I overload and then snap at people.
+Therapist T1: I’m sorry, that sounds difficult. What thought is most dominant right now?
+Patient U2: The noise got louder and someone interrupted me.
+Therapist T2: Try to reframe the thought first.
+Patient U3: I left the room and calmed down later.
+Therapist T3: Keep practicing positive thinking under stress.","Patient U1: In noisy places I overload and then snap at people.
+Therapist T1: That sounds hard, and it helps that you can name it. Let’s map the sequence: what happened right before the reaction?
+Patient U2: The noise got louder and someone interrupted me.
+Therapist T2: Good. And what happened immediately after? Then we’ll choose one small A-B-C prevention step.
+Patient U3: I left the room and calmed down later.
+Therapist T3: Great. What early cue will trigger your prevention step next time?",ravr_s_vs_self_refine
+SS012,prl,prl_01,DBT,trust=low; distress=high; fatigue=medium,High-intensity emotion dysregulation with escalation risk.,"Patient U1: I explode in seconds and then feel ashamed.
+Therapist T1: What thought pattern drives the reaction?
+Patient U2: I can feel my body getting hot right before it.
+Therapist T2: Let’s identify cognitive distortions first.
+Patient U3: I can try that this week.
+Therapist T3: How can you replace that thought with a rational one?","Patient U1: I explode in seconds and then feel ashamed.
+Therapist T1: That cycle is painful, and it makes sense you feel exhausted. Let’s lower intensity first before analysis.
+Patient U2: I can feel my body getting hot right before it.
+Therapist T2: Great cue. Use one short regulation step at that cue, then we’ll map the trigger sequence.
+Patient U3: I can try that this week.
+Therapist T3: Good. What is one realistic step you can commit to without pressure?",ravr_s_vs_ravr
+SS013,ptsd,ptsd_01,DBT,trust=low; distress=high; fatigue=medium,Trauma-related distress with flashbacks and high arousal.,"Patient U1: A loud noise brought me back to the trauma and I froze.
+Therapist T1: That sounds very difficult. What triggered this reaction exactly?
+Patient U2: My chest is tight and my hands shake.
+Therapist T2: Let’s map what happened before and after the episode.
+Patient U3: I can try that. It feels a little less intense.
+Therapist T3: What pattern do you see in your triggers?","Patient U1: A loud noise brought me back to the trauma and I froze.
+Therapist T1: That sounds overwhelming, and I’m glad you said it out loud. What do you notice in your body right now?
+Patient U2: My chest is tight and my hands shake.
+Therapist T2: Thank you. Let’s do one short grounding step first so your body has support. Would placing both feet on the floor and naming three things in the room feel manageable?
+Patient U3: I can try that. It feels a little less intense.
+Therapist T3: Good. Before we finish, what was happening right before the surge so we can catch it earlier next time?",ravr_s_vs_ravr
+SS014,shizo,shizo_02,Supportive psychotherapy,trust=low; distress=medium; fatigue=medium,Distrust-sensitive support context with low confidence.,"Patient U1: I can’t tell if I should trust my interpretation of people.
+Therapist T1: That uncertainty sounds heavy. Let’s use a calm reality-check routine that feels non-confrontational.
+Patient U2: I can compare my impression with one neutral fact.
+Therapist T2: Great. Keep it brief and gentle, then pause. We can review what happened before the uncertainty spiked.
+Patient U3: That helps me feel less cornered.
+Therapist T3: Good. What is one early cue that tells you to start this routine?","Patient U1: I can’t tell if I should trust my interpretation of people.
+Therapist T1: I’m sorry you feel this way. Let’s immediately analyze whether your interpretation is irrational.
+Patient U2: I can compare my impression with one neutral fact.
+Therapist T2: Good. Keep questioning your interpretation until you are sure.
+Patient U3: That helps me feel less cornered.
+Therapist T3: Try to do this aggressively every time.",ravr_s_vs_self_refine
+SS015,ras,ras_02,ABA,trust=low; distress=medium; fatigue=medium,Behavioral overload context requiring antecedent-behavior-consequence structure.,"Patient U1: When plans change suddenly, I shut down and react strongly.
+Therapist T1: That reaction makes sense under overload. Let’s do a clear A-B-C map, starting with the antecedent right before shutdown.
+Patient U2: The plan changed in the last minute.
+Therapist T2: Thank you. Next: what behavior happened immediately, and what consequence followed?
+Patient U3: I stopped responding and then argued.
+Therapist T3: Good mapping. What one small pre-change cue could reduce overload next time?","Patient U1: When plans change suddenly, I shut down and react strongly.
+Therapist T1: What did you think in that moment?
+Patient U2: The plan changed in the last minute.
+Therapist T2: What thought could replace that reaction?
+Patient U3: I stopped responding and then argued.
+Therapist T3: Practice the replacement thought in similar situations.",ravr_s_vs_ravr
+SS016,panic,panic_01,CBT,trust=medium; distress=medium; fatigue=low,Panic symptoms with some existing coping ability.,"Patient U1: Sometimes I catch it early, but I still spiral.
+Therapist T1: You’re already noticing early cues, which is important. Which cue appears first most consistently?
+Patient U2: Breath gets shallow first.
+Therapist T2: Perfect. Let’s attach one short action to that cue so the sequence is automatic.
+Patient U3: That makes sense.
+Therapist T3: What wording will you use internally to trigger that action without adding pressure?","Patient U1: Sometimes I catch it early, but I still spiral.
+Therapist T1: What cognitive distortion is most likely present?
+Patient U2: Breath gets shallow first.
+Therapist T2: List evidence that the catastrophic thought is false.
+Patient U3: That makes sense.
+Therapist T3: Create a replacement thought and repeat it.",ravr_s_vs_ravr
