@@ -2,8 +2,8 @@
 
 This repository contains the dataset, human evaluation results, and evaluation scripts for the paper:
 
-> **RAVR-S: State-Sensitive Verification and Repair for Rule-Governed LLM Dialogue**
-> Anonymous ARR Submission
+> **RAVR-S: State-Sensitive Verification and Repair for Trustworthy Rule-Governed LLM Dialogue**
+> Accepted at the ICML 2026 Workshop on Trustworthy AI for Good
 
 ---
 
